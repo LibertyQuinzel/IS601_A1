@@ -24,4 +24,5 @@ whoami: displays the name of the current user aka username.
 
 lscpu: displays information about your machine's cpu.
 
+echo: echo "string!" :will display the message inside quotes, or display the value of a variable. for e.g. echo DATA will display the value of the variable DATA.
 
