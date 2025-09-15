@@ -32,4 +32,4 @@ git init: initializes a new git repository in the current directory.
 
 git add: git add filename : add a specific file to the staging area, that is, you're making changes before committing them
 
-  
+git commit:git commit: Records the changes that git add command added. -m option for adding a message in "quotes".   
