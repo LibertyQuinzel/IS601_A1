@@ -29,3 +29,7 @@ echo: echo "string!" :will display the message inside quotes, or display the val
 cp: cp sourcefile destination :will copy the contents of the file from the source to the destination. the destination can be a file name or a path to a directory. if you wish to copy directories, use the -r option.
 
 git init: initializes a new git repository in the current directory. 
+
+git add: git add filename : add a specific file to the staging area, that is, you're making changes before committing them
+
+  
