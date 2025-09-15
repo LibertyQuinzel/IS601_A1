@@ -8,3 +8,5 @@ Has 3 options
 -l a detailed list 
 -a includes the hidden files
 -h human readable format files
+
+mkdir: mkdir 'name_of_the_directory' creates a new direcotry in the directory that you are in.
