@@ -22,3 +22,6 @@ cat: cat filename : will dsiplay the contents of the file.
 
 whoami: displays the name of the current user aka username.
 
+lscpu: displays information about your machine's cpu.
+
+
