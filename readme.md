@@ -10,3 +10,6 @@ Has 3 options
 -h human readable format files
 
 mkdir: mkdir 'name_of_the_directory' creates a new direcotry in the directory that you are in.
+
+cd: cd 'path/of/directory/without/quotes' goes to the directory that you mentioned. another way of saying it is, the current directory changes to the path you specified.
+
