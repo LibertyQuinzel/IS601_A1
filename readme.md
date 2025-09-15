@@ -19,3 +19,6 @@ Has 2 options
 -f deletes without confirmation.
 
 cat: cat filename : will dsiplay the contents of the file.
+
+whoami: displays the name of the current user aka username.
+
