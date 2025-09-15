@@ -13,3 +13,7 @@ mkdir: mkdir 'name_of_the_directory' creates a new direcotry in the directory th
 
 cd: cd 'path/of/directory/without/quotes' goes to the directory that you mentioned. another way of saying it is, the current directory changes to the path you specified.
 
+rm: rm filename :will delete the file. 
+Has 2 options
+-r will delete a directory
+-f deletes without confirmation.
