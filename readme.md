@@ -1,4 +1,10 @@
 
 Creating a linux and git cheat sheet! 
 
-pwd: displays the full path of the current directory that you are in. 
+pwd: displays the full path of the current directory that you are in.
+
+ls: displays a list of all the files and directories in the directory that you are in.
+Has 3 options
+-l a detailed list 
+-a includes the hidden files
+-h human readable format files
