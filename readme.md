@@ -36,3 +36,4 @@ git commit:git commit: Records the changes that git add command added. -m option
 
 git rm: git rm filename : similar to git add, you can remove files before committing.
  
+git checkout: git checkout existingbranch, git checkout -b new-branch : switches between branches, or creates new branches, respectively.
