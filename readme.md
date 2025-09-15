@@ -17,3 +17,5 @@ rm: rm filename :will delete the file.
 Has 2 options
 -r will delete a directory
 -f deletes without confirmation.
+
+cat: cat filename : will dsiplay the contents of the file.
