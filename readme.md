@@ -26,3 +26,4 @@ lscpu: displays information about your machine's cpu.
 
 echo: echo "string!" :will display the message inside quotes, or display the value of a variable. for e.g. echo DATA will display the value of the variable DATA.
 
+cp: cp sourcefile destination :will copy the contents of the file from the source to the destination. the destination can be a file name or a path to a directory. if you wish to copy directories, use the -r option.
